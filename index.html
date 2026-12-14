@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python in de klas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Python in de klas: <b>theorie</b> en oefeningen</h1>
+      <p>Lees de theorie per les en oefen meteen. Elke oefening verbetert zichzelf. Onder <b>Mijn dag</b> zie je wat je vandaag gemaakt hebt en maak je er een PDF van.</p>
+      <div class="who">
+        <label>Je naam<input id="naam" autocomplete="name" placeholder="Voornaam en naam"></label>
+        <label>Klas<input id="klas"></label>
+      </div>
+    </div>
+    <div class="win" aria-label="Voorbeeld van Thonny met editor en shell">
+      <div class="bar"><i></i><i></i><i></i><span>Thonny · main.py</span><span class="run" title="Run"></span></div>
+      <div class="lab">Editor</div>
+<pre><span class="ln">1</span><span class="hl-k">naam</span> = <span class="hl-f">input</span>(<span class="hl-s">"Wat is je naam? "</span>)
+<span class="ln">2</span>leeftijd = <span class="hl-n">15</span>
+<span class="ln">3</span><span class="hl-f">print</span>(<span class="hl-s">f"Hallo {naam}, je bent {leeftijd}."</span>)</pre>
+      <div class="shell"><div class="lab">Shell</div>
+<pre><span style="color:#9fb0c2">&gt;&gt;&gt; %Run main.py</span>
+Wat is je naam? <span style="color:#7fd3ff">Lotte</span>
+Hallo Lotte, je bent 15.</pre></div>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Lessen">
+  <div class="wrap" id="tabs"></div>
+</nav>
+
+<main class="wrap" id="main">
+
+<!-- ================= T1 L1 ================= -->
+<article class="lesson" id="L-t1l1">
+  <div class="lhead"><div><div class="k">T1 · L1 · Kennismaking met Python</div><h2>De programmeeromgeving en de programmeertaal</h2></div><div class="seg"></div></div>
+  <div class="pane th" data-p="theorie">
+    <section class="full"><h3>Na deze les kan ik …</h3><ul class="goals">
+      <li>uitleggen wat een programma is;</li><li>uitleggen wat programmeren betekent;</li><li>uitleggen wat een programmeertaal is;</li><li>uitleggen wat een IDE of programmeeromgeving is;</li><li>vertellen dat we Python gebruiken in Thonny;</li><li>de editor en de shell in Thonny aanwijzen;</li><li>uitleggen wat syntax betekent;</li><li>het verschil tussen Python en Thonny uitleggen.</li></ul></section>
+    <section><h3>Begrippen</h3><table class="stack"><thead><tr><th>Begrip</th><th>Uitleg</th></tr></thead><tbody>
+      <tr><td><b>programma</b></td><td>Een reeks instructies die een computer uitvoert om een taak te volbrengen.</td></tr>
+      <tr><td><b>programmeertaal</b></td><td>Een taal waarmee je instructies aan een computer geeft.</td></tr>
+      <tr><td><b>Python</b></td><td>Een programmeertaal die duidelijke en eenvoudig leesbare code gebruikt.</td></tr>
+      <tr><td><b>programmeeromgeving</b></td><td>Een programma waarin je code kunt schrijven, uitvoeren en controleren.</td></tr>
+      <tr><td><b>IDE</b></td><td>Een programmeeromgeving met alle hulpmiddelen om een programma te maken en uit te voeren.</td></tr>
+      <tr><td><b>Thonny</b></td><td>Een eenvoudige IDE waarin je programma's in Python schrijft en uitvoert.</td></tr>
+      <tr><td><b>editor</b></td><td>Het deel waarin je code schrijft en bewaart.</td></tr>
+      <tr><td><b>shell</b></td><td>Het deel waarin je meteen Python-instructies uitvoert en de resultaten ziet.</td></tr>
+      <tr><td><b>syntax</b></td><td>De schrijfregels waaraan code moet voldoen zodat de computer ze begrijpt.</td></tr>
+    </tbody></table></section>
+    <section><h3>IDE = Integrated Development Environment</h3>
+      <p>In het Nederlands: een <b>geïntegreerde ontwikkelomgeving</b>. Het is een programma waarin je code kunt <b>schrijven</b>, <b>uitvoeren</b> en <b>controleren</b>.</p>
+      <table><thead><tr><th>Letter</th><th>Staat voor</th></tr></thead><tbody><tr><td>I</td><td>Integrated</td></tr><tr><td>D</td><td>Development</td></tr><tr><td>E</td><td>Environment</td></tr></tbody></table>
+      <div class="note"><b>Python of Thonny?</b> Python is de <b>programmeertaal</b>. Thonny is de <b>programmeeromgeving</b> waarin we die taal schrijven. Andere programmeertalen zijn bv. Java, JavaScript en C#.</div>
+    </section>
+    <section><h3>Thonny verkennen</h3>
+      <ul><li><b>Editor</b>: bovenaan, naast de regelnummers (1, 2, 3 …). Hier schrijf je je instructies.</li>
+      <li><b>Shell</b>: onderaan, naast <code class="i">&gt;&gt;&gt;</code>. Hier verschijnt het resultaat.</li>
+      <li><b>Groene knop</b>: voert de code uit (= runnen).</li>
+      <li><b>STOP-knop</b>: stopt het programma.</li></ul>
+    </section>
+    <section><h3>Je eerste programma</h3>
+      <p>Typ deze instructie in de editor en klik op de groene knop:</p>
+      <pre class="c" data-hl>print("Hello World!")</pre>
+      <p>In de shell verschijnt:</p>
+      <pre class="c"><span class="o">Hello World!</span></pre>
+      <p>De aanhalingstekens zie je <b>niet</b> in de uitvoer: ze tonen alleen aan Python waar de tekst begint en eindigt.</p>
+    </section>
+  </div>
+  <div class="pane" data-p="oefeningen"></div>
+</article>
+
+<!-- ================= T1 L2 ================= -->
+<article class="lesson" id="L-t1l2">
+  <div class="lhead"><div><div class="k">T1 · L2 · Kennismaking met Python</div><h2>Rekenen en getallen</h2></div><div class="seg"></div></div>
+  <div class="pane th" data-p="theorie">
+    <section class="full"><h3>Na deze les kan ik …</h3><ul class="goals">
+      <li>uitleggen wat een geheel getal is en er een voorbeeld van geven;</li><li>gehele getallen herkennen;</li><li>het datatype van een geheel getal noemen (= int);</li><li>uitleggen wat een kommagetal is en er een voorbeeld van geven;</li><li>een kommagetal herkennen en correct noteren in Python;</li><li>het datatype van een kommagetal noemen (= float);</li><li>de vier rekenkundige operatoren gebruiken;</li><li>uitleggen wanneer ik wel of geen spaties mag gebruiken;</li><li>voorspellen welk resultaat en datatype een bewerking oplevert;</li><li>de functie type() gebruiken;</li><li>print() gebruiken in de editor;</li><li>eenvoudige instructies in de shell invoeren.</li></ul></section>
+    <section><h3>Begrippen</h3><table class="stack"><thead><tr><th>Begrip</th><th>Uitleg</th></tr></thead><tbody>
+      <tr><td><b>geheel getal</b></td><td>Een getal zonder cijfers na de komma, bv. 8, -12, 0.</td></tr>
+      <tr><td><b>kommagetal</b></td><td>Een getal met cijfers na de komma. In Python gebruik je hiervoor een <b>punt</b>: 3.5</td></tr>
+      <tr><td><b>datatype</b></td><td>Het soort waarde waarmee Python werkt, bv. een geheel getal, kommagetal of tekst.</td></tr>
+      <tr><td><b>int</b></td><td>Het datatype voor gehele getallen (van <i>integer</i>).</td></tr>
+      <tr><td><b>float</b></td><td>Het datatype voor kommagetallen (decimale getallen).</td></tr>
+      <tr><td><b>operator</b></td><td>Een teken waarmee Python een bewerking uitvoert.</td></tr>
+    </tbody></table></section>
+    <section><h3>int of float?</h3>
+      <p>Met <code class="i">type()</code> vraag je het datatype op:</p>
+      <pre class="c" data-hl>print(type(8))
+print(type(8.0))</pre>
+      <pre class="c"><span class="o">&lt;class 'int'&gt;
+&lt;class 'float'&gt;</span></pre>
+      <table><thead><tr><th>Waarde</th><th>Datatype</th></tr></thead><tbody>
+      <tr><td>8 · -12 · 0</td><td><b>int</b></td></tr><tr><td>8.0 · 3.5 · 0.0</td><td><b>float</b></td></tr></tbody></table>
+      <div class="note">Staat er een punt in het getal? Dan is het een <b>float</b>, ook bij 8.0.</div>
+    </section>
+    <section class="full"><h3>Rekenkundige operatoren</h3>
+      <div class="ops"><div><b>+</b>optellen<br><small>3 + 4 → 7</small></div><div><b>-</b>aftrekken<br><small>6 - 3 → 3</small></div><div><b>*</b>vermenigvuldigen<br><small>4 * 2 → 8</small></div><div><b>/</b>delen<br><small>8 / 2 → 4.0</small></div></div>
+      <div class="note">Delen met <code class="i">/</code> geeft <b>altijd een float</b>, ook als de deling precies uitkomt: <code class="i">20 / 5</code> geeft <code class="i">4.0</code> en <code class="i">7 / 2</code> geeft <code class="i">3.5</code>.</div>
+    </section>
+    <section><h3>Spaties</h3>
+      <p>Spaties vóór en na een rekenteken <b>mogen</b> en maken de code leesbaarder: <code class="i">8+4</code> en <code class="i">8 + 4</code> geven allebei 12.</p>
+      <p>Een spatie <b>tussen twee cijfers</b> mag niet. Python ziet 25 als één getal, maar 2 5 niet:</p>
+      <pre class="c"><span class="o">&gt;&gt;&gt; 2 5 + 4
+SyntaxError: invalid syntax</span></pre>
+    </section>
+    <section><h3>Veelgemaakte fouten</h3><table class="stack"><thead><tr><th>Fout</th><th>Probleem</th><th>Juist</th></tr></thead><tbody>
+      <tr><td><code>print(4,5 + 2)</code></td><td>komma i.p.v. punt</td><td><code>print(4.5 + 2)</code></td></tr>
+      <tr><td><code>print(6 x 3)</code></td><td>x i.p.v. *</td><td><code>print(6 * 3)</code></td></tr>
+      <tr><td><code>print(12 : 4)</code></td><td>: i.p.v. /</td><td><code>print(12 / 4)</code></td></tr>
+      <tr><td><code>print(2 5 + 4)</code></td><td>spatie tussen cijfers</td><td><code>print(25 + 4)</code></td></tr>
+    </tbody></table></section>
+  </div>
+  <div class="pane" data-p="oefeningen"></div>
+</article>
+
+<!-- ================= T2 L1 ================= -->
+<article class="lesson" id="L-t2l1">
+  <div class="lhead"><div><div class="k">T2 · L1 · Werken met tekst en variabelen</div><h2>Variabelen</h2></div><div class="seg"></div></div>
+  <div class="pane th" data-p="theorie">
+    <section><h3>Begrippen</h3><table class="stack"><thead><tr><th>Begrip</th><th>Uitleg</th></tr></thead><tbody>
+      <tr><td><b>variabele</b></td><td>Een benoemde plaats in het geheugen waarin een waarde bewaard wordt. Elke variabele heeft een <b>naam</b>, een <b>waarde</b> en een <b>datatype</b>.</td></tr>
+      <tr><td><b>assignment statement</b> (toekenning)</td><td>Een regel code die een waarde in een variabele stopt, bv. <code>naam = "Lotte"</code> of <code>punten = punten + 1</code>.</td></tr>
+      <tr><td><b>toekenningsoperator</b></td><td>Het <code>=</code>-teken. Het betekent niet "is gelijk aan" zoals in wiskunde, maar "stop de waarde rechts in de variabele links".</td></tr>
+    </tbody></table></section>
+    <section><h3>Een variabele is een doos met een etiket</h3>
+      <p>Op het <b>etiket</b> staat de naam, in de <b>doos</b> zit de waarde.</p>
+      <div class="box"><div class="doos"><span>naam</span>"Lotte"</div><div class="doos"><span>leeftijd</span>15</div><div class="doos"><span>lengte</span>1.68</div><div class="doos"><span>is_leerling</span>True</div></div>
+      <pre class="c" data-hl>naam = "Lotte"
+print(naam)
+print("naam")</pre>
+      <pre class="c"><span class="o">Lotte
+naam</span></pre>
+      <p>Zonder aanhalingstekens print Python de <b>waarde</b> van de variabele. Met aanhalingstekens is het gewone tekst.</p>
+    </section>
+    <section><h3>Datatypes</h3><table class="stack"><thead><tr><th>Datatype</th><th>Betekenis</th><th>Voorbeeld</th></tr></thead><tbody>
+      <tr><td><b>str</b></td><td>tekst (string)</td><td><code>"pizza"</code></td></tr>
+      <tr><td><b>int</b></td><td>geheel getal</td><td><code>42</code></td></tr>
+      <tr><td><b>float</b></td><td>kommagetal</td><td><code>3.5</code></td></tr>
+      <tr><td><b>bool</b></td><td>True of False</td><td><code>False</code></td></tr></tbody></table>
+      <div class="note"><code class="i">"15"</code> staat tussen aanhalingstekens en is dus tekst (str). <code class="i">15</code> zonder aanhalingstekens is een getal (int).</div>
+      <p>Een kommagetal schrijf je met een <b>punt</b>. Met <code class="i">type()</code> vraag je het datatype op: <code class="i">print(type(lengte))</code> toont <code class="i">&lt;class 'float'&gt;</code>.</p>
+    </section>
+    <section><h3>Een goede naam kiezen</h3>
+      <ul><li>Een naam bestaat uit <b>letters</b>, <b>cijfers</b> en <b>underscores</b> ( _ ).</li><li>Hij begint met een <b>letter</b> of een <b>underscore</b>, nooit met een cijfer.</li><li>Geen spaties, geen streepjes (-).</li><li>Geen woorden van Python zelf, zoals <code class="i">if</code>, <code class="i">while</code>, <code class="i">class</code>.</li><li>Python is <b>hoofdlettergevoelig</b>: <code class="i">Naam</code> en <code class="i">naam</code> zijn twee verschillende variabelen.</li></ul>
+      <p><b>Afspraak:</b> kleine letters, woorden gescheiden door een underscore, en betekenisvol: <code class="i">punten_wiskunde</code> in plaats van <code class="i">pw</code>.</p>
+    </section>
+    <section><h3>Een nieuwe waarde</h3>
+      <p>Een variabele onthoudt maar <b>één</b> waarde: de <b>laatste</b>. Een nieuwe waarde overschrijft de oude.</p>
+      <pre class="c" data-hl>punten = 12
+punten = 17
+punten = punten + 1
+print(punten)</pre>
+      <pre class="c"><span class="o">18</span></pre>
+      <p>Bij <code class="i">punten = punten + 1</code> rekent Python eerst het <b>rechterdeel</b> uit (17 + 1) en stopt dan het resultaat in <code class="i">punten</code>. Alleen het resultaat wordt bewaard, niet de berekening.</p>
+    </section>
+    <section class="full"><h3>Tekst en variabelen printen: drie manieren</h3>
+      <pre class="c" data-hl>voornaam = "Noor"
+aantal_broers = 2
+print(voornaam + " heeft " + str(aantal_broers) + " broers.")
+print(voornaam, "heeft", aantal_broers, "broers.")
+print(f"{voornaam} heeft {aantal_broers} broers.")</pre>
+      <table class="stack"><thead><tr><th>Manier</th><th>Spaties tussen de stukken</th><th>Getallen (int)</th></tr></thead><tbody>
+      <tr><td><b>+</b> (concatenatie)</td><td>zelf typen</td><td>eerst <code>str()</code> gebruiken</td></tr>
+      <tr><td><b>,</b> (komma's)</td><td>automatisch</td><td>mag gewoon</td></tr>
+      <tr><td><b>f-string</b></td><td>zelf typen</td><td>mag gewoon</td></tr></tbody></table>
+      <div class="note"><code class="i">print("Hallo" + naam)</code> geeft <code class="i">HalloLotte</code>: + plakt de stukken gewoon aan elkaar, zonder spatie. En <code class="i">naam + " is " + leeftijd</code> geeft een fout als leeftijd een getal is: met + plak je alleen tekst aan tekst. Gebruik <code class="i">str(leeftijd)</code>.</div>
+      <p>Bij een <b>f-string</b> zet je een <code class="i">f</code> vóór de aanhalingstekens en de variabelen tussen accolades <code class="i">{ }</code>.</p>
+    </section>
+  </div>
+  <div class="pane" data-p="oefeningen"></div>
+</article>
+
+<!-- ================= T3 L1 ================= -->
+<article class="lesson" id="L-t3l1">
+  <div class="lhead"><div><div class="k">T3 · L1 · Invoer met input()</div><h2>Invoer met de functie input()</h2></div><div class="seg"></div></div>
+  <div class="pane th" data-p="theorie">
+    <section class="full"><h3>Na deze les kan ik …</h3><ul class="goals">
+      <li>uitleggen wat invoer en uitvoer is;</li><li>met input() een duidelijke vraag aan de gebruiker stellen;</li><li>het antwoord bewaren in een variabele;</li><li>uitleggen dat input() altijd een string oplevert, ook bij een getal;</li><li>het verschil uitleggen tussen print("naam") en print(naam);</li><li>een antwoord combineren met tekst tot een persoonlijke boodschap;</li><li>meerdere vragen na elkaar stellen en de antwoorden combineren;</li><li>fouten met input() opsporen en verbeteren.</li></ul></section>
+    <section><h3>Begrippen</h3><table class="stack"><thead><tr><th>Begrip</th><th>Uitleg</th></tr></thead><tbody>
+      <tr><td><b>invoer</b> (input)</td><td>informatie die de gebruiker aan het programma geeft</td></tr>
+      <tr><td><b>uitvoer</b> (output)</td><td>informatie die een programma op het scherm toont</td></tr>
+      <tr><td><b>input()</b></td><td>een functie die de gebruiker iets laat intypen</td></tr>
+      <tr><td><b>argument</b></td><td>de waarde tussen de haakjes van een functie</td></tr>
+      <tr><td><b>string</b> (str)</td><td>het datatype voor tekst</td></tr></tbody></table></section>
+    <section><h3>Hoe werkt input()?</h3>
+      <ul><li>Met <code class="i">print()</code> toont een programma iets: <b>uitvoer</b>. Met <code class="i">input()</code> vraagt het iets: <b>invoer</b>.</li>
+      <li>Tussen de haakjes staat de <b>vraag</b>, tussen aanhalingstekens. Die vraag is het <b>argument</b>.</li>
+      <li>Het programma <b>wacht</b> tot de gebruiker iets intypt en op <b>Enter</b> drukt.</li>
+      <li>Bewaar het antwoord in een <b>variabele</b> om het later te gebruiken.</li></ul>
+      <pre class="c" data-hl>naam = input("Wat is je naam? ")
+print("Hallo " + naam)</pre>
+      <pre class="c"><span class="o">Wat is je naam? Lotte
+Hallo Lotte</span></pre>
+      <div class="note">Zet een <b>spatie na het vraagteken</b>, anders plakt het antwoord tegen de vraag aan.</div>
+    </section>
+    <section><h3>input() geeft altijd een string</h3>
+      <pre class="c" data-hl>leeftijd = input("Hoe oud ben je? ")
+print("Volgend jaar ben je " + leeftijd + "1")
+print(type(leeftijd))</pre>
+      <pre class="c"><span class="o">Hoe oud ben je? 15
+Volgend jaar ben je 151
+&lt;class 'str'&gt;</span></pre>
+      <p>De gebruiker typt 15, maar <code class="i">leeftijd</code> is de tekst <code class="i">"15"</code>. Met + worden <code class="i">"15"</code> en <code class="i">"1"</code> aan elkaar geplakt: Python rekent niet met tekst.</p>
+    </section>
+    <section><h3>Meerdere vragen combineren</h3>
+      <pre class="c" data-hl>voornaam = input("Wat is je voornaam? ")
+achternaam = input("Wat is je achternaam? ")
+print(voornaam + " " + achternaam)
+print(f"{voornaam} {achternaam} is welkom!")</pre>
+      <p>Stel een <b>duidelijke vraag</b> (bv. "Hoe oud ben je?" in plaats van "Getal?"), zodat de gebruiker weet wat hij moet intypen.</p>
+    </section>
+    <section class="full"><h3>Veelgemaakte fouten</h3><table class="stack"><thead><tr><th>Fout</th><th>Wat is er fout?</th><th>Juist</th></tr></thead><tbody>
+      <tr><td><code>naam = input"Wat is jouw naam? "</code></td><td>haakjes ontbreken</td><td><code>naam = input("Wat is jouw naam? ")</code></td></tr>
+      <tr><td><code>naam = input(Wat is jouw naam?)</code></td><td>aanhalingstekens ontbreken</td><td><code>naam = input("Wat is jouw naam? ")</code></td></tr>
+      <tr><td><code>print("Hallo " naam)</code></td><td>+ (of komma) ontbreekt</td><td><code>print("Hallo " + naam)</code></td></tr>
+      <tr><td><code>naam input("Naam: ")</code></td><td>het =-teken ontbreekt</td><td><code>naam = input("Naam: ")</code></td></tr>
+      <tr><td><code>print("Hallo" + naam)</code></td><td>spatie na Hallo ontbreekt</td><td><code>print("Hallo " + naam)</code></td></tr>
+      <tr><td><code>stad = Input("Waar woon je? ")</code></td><td>input met kleine letter</td><td><code>stad = input("Waar woon je? ")</code></td></tr>
+      <tr><td><code>leeftijd = input("Hoe oud ben je?")</code></td><td>spatie na het vraagteken</td><td><code>leeftijd = input("Hoe oud ben je? ")</code></td></tr>
+    </tbody></table></section>
+  </div>
+  <div class="pane" data-p="oefeningen"></div>
+</article>
+
+
+<!-- ================= Mijn dag ================= -->
+<article class="lesson" id="L-dag">
+  <div class="lhead"><div><div class="k" id="dagdatum">Vandaag</div><h2>Mijn dag</h2></div></div>
+  <div class="dag-top">
+    <div class="stat"><b id="s-ok">0</b>oefeningen juist vandaag<div class="row"><div><strong id="s-pog">0</strong>pogingen in totaal</div><div><strong id="s-tijd">0:00</strong>tijd aan oefeningen</div><div><strong id="s-bezig">0</strong>nog bezig</div></div></div>
+    <div class="pdfbox"><h3>PDF van vandaag</h3><p>De PDF toont je naam, elke oefening die je vandaag gemaakt hebt, de opgave en jouw oplossing, hoeveel keer je geprobeerd hebt tot ze juist was en hoe lang je eraan werkte. Zo kan je je oplossingen bewaren. Vul eerst bovenaan je naam en klas in.</p>
+      <div class="acts" style="margin:0"><button class="btn y" id="pdfbtn">Maak PDF</button><span class="msg" id="pdfmsg" role="status"></span></div></div>
+  </div>
+  <div id="logwrap"></div>
+  <p style="color:var(--mute);font-size:14px;margin-top:16px">Je resultaten worden alleen op dit toestel en in deze browser bewaard. Morgen begint een nieuw overzicht.</p>
+</article>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
